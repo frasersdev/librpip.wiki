@@ -1,1 +1,1 @@
-Welcome to the librpip wiki!
+Please see [http://librpip.frasersdev.net/](http://librpip.frasersdev.net/) for [library documentation](http://librpip.frasersdev.net/documentation/) and [peripheral configuration](http://librpip.frasersdev.net/peripheral-config/).
